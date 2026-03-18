@@ -1,0 +1,11 @@
+Dictionary Attack Results
+==================================================
+Total attempts: 159
+Time elapsed: 0.00 seconds
+Cracked: 2/2
+Success rate: 100.0%
+
+Cracked Passwords:
+--------------------------------------------------
+[+] CRACKED: testuser:password123
+[+] CRACKED: admin:123456
