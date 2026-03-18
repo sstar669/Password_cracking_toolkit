@@ -2,7 +2,7 @@
 
 Repository: https://github.com/sstar669/Password_cracking_toolkit
  
-GitHub
+Documentation and Video: https://drive.google.com/drive/folders/1JlAJV6wkgJDZaR_aq2HyrjtvxRh0A6fw?usp=drive_link
 
 Purpose: A defensive and educational password security auditing toolkit built for ethical environments to evaluate password strength, generate dictionaries, extract hashes, simulate brute‑force attacks, and analyze password vulnerabilities. 
 GitHub
