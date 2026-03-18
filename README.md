@@ -1,1 +1,2 @@
-# Password_cracking_toolkit
+## Password Security Auditing Toolkit
+A defensive cybersecurity toolkit built for authorized environments to evaluate password strength, identify weak credential practices, and support security audits. It helps administrators and security teams test authentication resilience, detect risky password patterns, and improve overall account protection through ethical, permission-based assessment workflows.
